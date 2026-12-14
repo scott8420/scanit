@@ -4,3 +4,11 @@ compile_commands.json
 *.o
 *.a
 .cache/
+
+# Session docs stay local, never in the repo
+/docs/HANDOFF.md
+/docs/RULES.md
+/docs/INVENTORY.md
+/docs/ARC.md
+/docs/PROGRESS.md
+/docs/CANON.md
